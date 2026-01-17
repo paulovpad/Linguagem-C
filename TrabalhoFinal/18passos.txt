@@ -1,0 +1,18 @@
+# 18 passos
+aXXb
+cXXd
+efgh
+ijkl
+m..n
+
+# solucao
+0000
+0000
+0000
+0XX0
+0XX0
+
+# grupos
+1
+a b c d e f g h i j k l m n
+
